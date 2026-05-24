@@ -1,0 +1,20 @@
+{
+  "name": "@ticket/services",
+  "version": "1.0.0",
+  "description": "heres a simple sdk for handling apis and separate it from front-end project",
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "scripts": {
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@ticket/shared-types": "workspace:*",
+    "zod": "catalog:frontend"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.13.1",
+  "extends": "../../tsconfig.base.json"
+}
